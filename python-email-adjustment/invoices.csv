@@ -1,0 +1,5 @@
+name,email,invoice_no,amount,due_date,paid
+Amina Wanjiru,amina@example.com,INV-001,12500,2026-10-30,no
+Brian Otieno,brian@example.com,INV-002,8000,2026-11-10,no
+Grace Mutua,grace@example.com,INV-003,15000,2026-11-05,yes
+David Kamau,david@example.com,INV-004,6500,2026-12-15,no
